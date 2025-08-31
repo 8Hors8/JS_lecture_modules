@@ -1,2 +1,2 @@
-require ('./css/style.css');
-require  ('./js/app');
+import './css/style.css';
+import './js/app.js';

@@ -1,9 +1,4 @@
-
-const GameModule = require('./game.js');
-const Game = GameModule.Game;  
-const GameSavingData = GameModule.GameSavingData;
-const loadGame = GameModule.readGameSaving;
-const saveGame = GameModule.writeGameSaving;
+import { Game, GameSavingData, readGameSaving as loadGame, writeGameSaving as saveGame } from './game.js';
 
 const game = new Game();
 game.start();

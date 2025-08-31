@@ -1,2 +1,3 @@
- class Character {
+export class Character {
+  // тело класса
 }

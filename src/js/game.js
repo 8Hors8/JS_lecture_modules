@@ -1,27 +1,19 @@
+import { Character } from './domain.js';
 
-const  Character = require ('./domain.js');
-
-class Game {
+export class Game {
   start() {
     console.log('game started');
   }
 }
 
-class GameSavingData {
+export class GameSavingData {
   // тело класса, если нужно
 }
 
-function readGameSaving() {
+export function readGameSaving() {
   // тело функции
 }
 
-function writeGameSaving() {
+export function writeGameSaving() {
   // тело функции
 }
-
-module.exports = {
-  Game,
-  GameSavingData,
-  readGameSaving,
-  writeGameSaving,
-};
